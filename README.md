@@ -112,3 +112,10 @@ no values are committed anywhere in this repo.
   logging function or table from `sql/user-schema.sql`.
 - Default protected routes (`/profile`, `/account/*`, `/projects`,
   `/api-keys`, `/billing`) are a starting set — override via env.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-auth, keep the NOTICE with your copy.
+
+kita-auth is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
