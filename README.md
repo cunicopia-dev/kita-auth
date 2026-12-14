@@ -1,6 +1,6 @@
 # kita-auth
 
-Authentication + authorization building blocks for the [kita](https://github.com/cunicopia-dev/kita-auth) micro-SaaS framework (Keith's Information Technology Architecture). Firebase on the client, a Lambda authorizer at the API gateway, Postgres for the user store. Guest-by-default, three credential types, logging that can never break auth.
+Authentication + authorization building blocks for the [kita](https://github.com/cunicopia-dev/kita) micro-SaaS framework (Keith's Information Technology Architecture). Firebase on the client, a Lambda authorizer at the API gateway, Postgres for the user store. Guest-by-default, three credential types, logging that can never break auth.
 
 ## What's inside
 
